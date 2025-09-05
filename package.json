@@ -1,0 +1,36 @@
+{
+  "name": "vue3-otp-input-dynamic",
+  "version": "1.0.1",
+  "description": "A lightweight OTP/PIN input component for Vue 3 with auto-focus, paste support, and dynamic length.",
+  "main": "dist/vue3-otp-input.umd.js",
+  "module": "dist/vue3-otp-input.es.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "publish:npm": "npm publish --access public"
+  },
+  "keywords": [
+    "vue",
+    "vue3",
+    "otp",
+    "pin",
+    "input",
+    "component",
+    "verification"
+  ],
+  "author": "Tesfamariam Teshome",
+  "license": "MIT",
+  "peerDependencies": {
+    "vue": "^3.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "vite": "^7.1.4",
+    "vue": "^3.5.21"
+  }
+}
